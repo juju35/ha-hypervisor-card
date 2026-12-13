@@ -3,7 +3,7 @@
 // A capture whose pixels did not change keeps its file untouched (see pixels.mjs).
 // Usage: npm run build && npm run screenshots
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -14,6 +14,8 @@ import { gifs, shots } from "./screenshot-scenes.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const cardJs = readFileSync(`${root}dist/hypervisor-card.js`, "utf8");
+// A new repository has no screenshots/ folder until the first captures are committed.
+mkdirSync(`${root}screenshots`, { recursive: true });
 // The page clock is frozen at this moment, in UTC with an en-US locale, so no capture depends on when or where it
 // is rendered (the recorder history below is laid out from the card's own Date.now()).
 const NOW = Date.parse("2026-06-12T13:05:00Z");
