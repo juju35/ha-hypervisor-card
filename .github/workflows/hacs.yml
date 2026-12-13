@@ -33,7 +33,22 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # The Marketplace validation looks for the built card in the latest release: before the first release there is
+      # none, and the first release itself waits for this job. Skipped until a release exists.
+      - name: Any release yet?
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/releases/latest" --silent 2>/dev/null; then
+            echo "first=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "first=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::No release yet: HACS validation skipped until the first release."
+          fi
+
       - name: HACS validation
+        if: steps.rel.outputs.first != 'true'
         uses: hacs/action@1ebf01c408f29afcb6406bd431bc98fd8cbb15aa # main
         with:
           category: plugin
