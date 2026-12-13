@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 - 2026-12-13
+
+### Features
+
+- Hypervisor Card and Hypervisor Mini Card (`custom:hypervisor-card`, `custom:hypervisor-mini-card`), with a visual editor
+- VMware ESXi / vCenter through ESXi Stats 0.8+, discovered from the entity and device registries
+- Generic hypervisors (Nutanix and others) from entities mapped in YAML
+- Animated illustrated header (server rack and its VMs) coloured by the host's state, day and night pictures
+- CPU, memory and running VMs gauges with their 24 h history; datastores, snapshots, uptime and licence tiles
+- Virtual machines list with filters; a VM unfolds with its details, power, reboot and snapshot buttons and its snapshots (delete oldest, latest or all)
+- Datastores and host sections (power policy, maintenance, temperature, host reboot and shutdown)
+- Confirmation before every action but powering a VM on; actions for administrators only
+- 22 languages
