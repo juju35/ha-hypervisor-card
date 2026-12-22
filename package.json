@@ -1,6 +1,6 @@
 {
   "name": "ha-hypervisor-card",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lovelace cards for Home Assistant to monitor and control hypervisors (VMware ESXi through ESXi Stats, Nutanix and others from your entities).",
   "private": true,
   "type": "module",

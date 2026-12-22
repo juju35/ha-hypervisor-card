@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 - 2026-12-22
+
+### Features
+- The cloud of the illustrated header is redrawn in relief, day and night: rounded puffs, a light edge and a soft shade.
+
 ## 1.0.0 - 2026-12-13
 
 ### Features
