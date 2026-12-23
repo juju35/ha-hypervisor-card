@@ -265,7 +265,7 @@ The source is split into ES modules under `src/` (entry `src/index.js`); `npm ru
 
 ### Releasing
 
-A release follows every `feat` or `fix` merge on `main` whose version has no tag yet: bump `version` in `package.json` and `package-lock.json` and add a `## <version>` section at the top of [CHANGELOG.md](https://github.com/juju35/ha-hypervisor-card/blob/main/CHANGELOG.md) in the same pull request.
+A release is started by hand only (`gh workflow run release.yml`) and publishes the version of `main` when it has no tag yet: bump `version` in `package.json` and `package-lock.json` and add a `## <version>` section at the top of [CHANGELOG.md](https://github.com/juju35/ha-hypervisor-card/blob/main/CHANGELOG.md) in the same pull request.
 
 ## Translations
 
