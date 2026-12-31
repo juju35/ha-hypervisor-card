@@ -12,6 +12,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-hypervisor-card/main/images/icon.svg" alt="Hypervisor Card" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-hypervisor-card">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 <p align="center">
   <a href="https://www.vmware.com/products/cloud-infrastructure/esxi-and-esx"><img src="https://raw.githubusercontent.com/juju35/ha-hypervisor-card/main/images/vmware.svg" alt="VMware ESXi" height="56"></a>&nbsp;&nbsp;
   <a href="https://www.nutanix.com"><img src="https://raw.githubusercontent.com/juju35/ha-hypervisor-card/main/images/nutanix.svg" alt="Nutanix" height="56"></a>
