@@ -74,6 +74,7 @@ export default {
   zoom_out: "Späť na kompaktné zobrazenie",
   title: "Názov (voliteľné, predvolene názov hostiteľa)",
   url: "URL otvorená ikonou (voliteľné)",
+  animations: "Animácie",
   illustration: "Ilustrácia",
   illustration_theme: "Téma ilustrácie",
   theme_auto: "Automaticky (podľa témy)",

@@ -74,6 +74,7 @@ export default {
   zoom_out: "Tillbaka till kompakt vy",
   title: "Titel (valfri, som standard värdens namn)",
   url: "URL som ikonen öppnar (valfri)",
+  animations: "Animationer",
   illustration: "Illustration",
   illustration_theme: "Illustrationens tema",
   theme_auto: "Automatiskt (följer temat)",

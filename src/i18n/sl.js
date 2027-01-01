@@ -74,6 +74,7 @@ export default {
   zoom_out: "Nazaj na strnjen prikaz",
   title: "Naslov (neobvezno, privzeto ime gostitelja)",
   url: "URL, ki ga odpre ikona (neobvezno)",
+  animations: "Animacije",
   illustration: "Ilustracija",
   illustration_theme: "Tema ilustracije",
   theme_auto: "Samodejno (sledi temi)",

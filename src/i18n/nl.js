@@ -74,6 +74,7 @@ export default {
   zoom_out: "Terug naar de compacte weergave",
   title: "Titel (optioneel, standaard de hostnaam)",
   url: "URL geopend door het pictogram (optioneel)",
+  animations: "Animaties",
   illustration: "Illustratie",
   illustration_theme: "Thema van de illustratie",
   theme_auto: "Automatisch (volgt het thema)",

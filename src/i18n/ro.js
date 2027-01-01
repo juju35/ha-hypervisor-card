@@ -74,6 +74,7 @@ export default {
   zoom_out: "Înapoi la vizualizarea compactă",
   title: "Titlu (opțional, implicit numele gazdei)",
   url: "URL deschis de pictogramă (opțional)",
+  animations: "Animații",
   illustration: "Ilustrație",
   illustration_theme: "Tema ilustrației",
   theme_auto: "Automat (urmează tema)",

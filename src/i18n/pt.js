@@ -74,6 +74,7 @@ export default {
   zoom_out: "Voltar à vista compacta",
   title: "Título (opcional, por omissão o nome do anfitrião)",
   url: "URL aberto pelo ícone (opcional)",
+  animations: "Animações",
   illustration: "Ilustração",
   illustration_theme: "Tema da ilustração",
   theme_auto: "Automático (segue o tema)",

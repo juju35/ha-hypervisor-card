@@ -74,6 +74,7 @@ export default {
   zoom_out: "Zpět na kompaktní zobrazení",
   title: "Název (volitelné, výchozí je název hostitele)",
   url: "URL otevřená ikonou (volitelné)",
+  animations: "Animace",
   illustration: "Ilustrace",
   illustration_theme: "Motiv ilustrace",
   theme_auto: "Automaticky (podle motivu)",

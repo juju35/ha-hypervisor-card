@@ -148,6 +148,7 @@ zoom: true
 | `title` | both | Host name | Card title |
 | `url` | both | Detected | Address opened in a new tab by the header icon: the host's web UI when the integration advertises it, else the ESXi Stats project page |
 | `illustration` | both | `true` | Illustrated header: a server rack with its VMs beside it, coloured by the host's state (LEDs grey for VMs switched off, an amber LED for maintenance or a licence expiring, a blinking red one for a VM in alert, everything grey and asleep when the host is offline). `false`: the classic header |
+| `animations` | both | `true` | The animations and the transitions: `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them |
 | `illustration_theme` | both | `auto` | Day or night picture: `auto` (follows the Home Assistant theme), `day` or `night`. Honours the OS "reduce motion" setting |
 | `show_title` / `show_subtitle` | both | `true` | Show the title / the subtitle (version, uptime) in the header |
 | `show_system` | both | `true` | CPU, memory and running VMs gauges |

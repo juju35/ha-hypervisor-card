@@ -74,6 +74,7 @@ export default {
   zoom_out: "Atpakaļ uz kompakto skatu",
   title: "Virsraksts (neobligāts, pēc noklusējuma resursdatora nosaukums)",
   url: "URL, ko atver ikona (neobligāts)",
+  animations: "Animācijas",
   illustration: "Ilustrācija",
   illustration_theme: "Ilustrācijas motīvs",
   theme_auto: "Automātiski (atbilst motīvam)",
