@@ -74,6 +74,7 @@ export default {
   zoom_out: "Tilbage til den kompakte visning",
   title: "Titel (valgfri, som standard værtens navn)",
   url: "URL åbnet af ikonet (valgfri)",
+  animations: "Animationer",
   illustration: "Illustration",
   illustration_theme: "Illustrationens tema",
   theme_auto: "Automatisk (følger temaet)",

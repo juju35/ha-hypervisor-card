@@ -74,6 +74,7 @@ export default {
   zoom_out: "Wróć do widoku kompaktowego",
   title: "Tytuł (opcjonalny, domyślnie nazwa hosta)",
   url: "Adres URL otwierany przez ikonę (opcjonalny)",
+  animations: "Animacje",
   illustration: "Ilustracja",
   illustration_theme: "Motyw ilustracji",
   theme_auto: "Automatyczny (zgodny z motywem)",

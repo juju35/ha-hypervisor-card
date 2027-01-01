@@ -118,6 +118,7 @@ export class HypervisorCardEditor extends HypervisorEditorBase {
   static get toggles() {
     return [
       ["illustration", true],
+      ["animations", true],
       ["show_title", true],
       ["show_subtitle", true],
       ["show_system", true],

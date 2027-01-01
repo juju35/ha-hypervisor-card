@@ -74,6 +74,7 @@ export default {
   zoom_out: "Vissza a kompakt nézethez",
   title: "Cím (nem kötelező, alapértelmezés a gazdagép neve)",
   url: "Az ikon által megnyitott URL (nem kötelező)",
+  animations: "Animációk",
   illustration: "Illusztráció",
   illustration_theme: "Az illusztráció témája",
   theme_auto: "Automatikus (követi a témát)",

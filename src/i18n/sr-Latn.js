@@ -74,6 +74,7 @@ export default {
   zoom_out: "Nazad na sažeti prikaz",
   title: "Naslov (opciono, podrazumevano ime hosta)",
   url: "URL koji otvara ikona (opciono)",
+  animations: "Animacije",
   illustration: "Ilustracija",
   illustration_theme: "Tema ilustracije",
   theme_auto: "Automatski (prati temu)",

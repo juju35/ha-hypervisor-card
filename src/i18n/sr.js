@@ -74,6 +74,7 @@ export default {
   zoom_out: "Назад на сажети приказ",
   title: "Наслов (опционо, подразумевано име хоста)",
   url: "URL који отвара икона (опционо)",
+  animations: "Анимације",
   illustration: "Илустрација",
   illustration_theme: "Тема илустрације",
   theme_auto: "Аутоматски (прати тему)",
